@@ -9,5 +9,5 @@
 - **Build Tool :** Gradle  
 - **IDE :** intelliJ  
 - **CI/CD Tool :** Jenkins
-- ** DB Server :** AWS(RDS)
-- ** Cloud Server :** AWS(EC2) 
+- **DB Server :** AWS(RDS)
+- **Cloud Server :** AWS(EC2) 
