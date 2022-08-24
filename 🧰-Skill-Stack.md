@@ -10,4 +10,4 @@
 - **IDE :** intelliJ  
 - **CI/CD Tool :** Jenkins
 - **DB Server :** AWS(RDS)
-- **Cloud Server :** AWS(EC2) 
+- **Application Server :** AWS(EC2) 
